@@ -9,9 +9,10 @@ is not pinned — edit it, extend it, or delete it as suits you.
 
 `fixtures/`, `verification/` and `.github/workflows/` are the published floor.
 
-`npm run verify:integrity` compares them against this repo's first commit — the one that was
-handed over — and the submission includes that output. A floor edited to make a check pass is
-read as a floor not passed.
+`npm run verify:integrity` compares them against the floor that was handed over — the commit
+named in `.github/floor-baseline`, or this repo's first commit when that one isn't in its history
+(a copy made from the template) — and the submission includes that output. A floor edited to
+make a check pass is read as a floor not passed.
 
 **One check is red on a fresh clone**: `declares at least one argument`, in
 `verification/tool.floor.test.ts`. That is a task, not a break — a tool with no arguments cannot
