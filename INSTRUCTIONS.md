@@ -176,8 +176,9 @@ Include the output of:
 npm run verify:integrity
 ```
 
-It compares `fixtures/`, `verification/` and `.github/workflows/` against this repo's first commit,
-the one we handed over, so it works however you got the repo and whatever you commit on top. If it
+It compares `fixtures/`, `verification/` and `.github/workflows/` against the floor we handed over:
+your repo's first commit if you used the template, or the commit named in `.github/floor-baseline`
+if you cloned. So it works however you got the repo and whatever you commit on top. If it
 prints a diff, we'll read the submission as not having passed the floor. It runs in CI too, so a
 slip shows up when you push, well before review.
 
